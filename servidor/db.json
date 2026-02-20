@@ -51,5 +51,27 @@
       "email": "valentina.rios@example.com"
     }
   ],
-  "tasks": []
+  "tasks": [
+    {
+      "id": "a101",
+      "userId": "3",
+      "title": "Hola",
+      "description": "Adios",
+      "status": "completada"
+    },
+    {
+      "id": "d366",
+      "userId": "3",
+      "title": "Hola",
+      "description": "GG",
+      "status": "pendiente"
+    },
+    {
+      "id": "5eea",
+      "userId": "3",
+      "title": "3",
+      "description": "3",
+      "status": "pendiente"
+    }
+  ]
 }
