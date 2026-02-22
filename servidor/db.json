@@ -53,25 +53,18 @@
   ],
   "tasks": [
     {
-      "id": "a101",
-      "userId": "3",
-      "title": "Hola",
-      "description": "Adios",
+      "id": "4031",
+      "userId": 3,
+      "title": "ss",
+      "description": "s",
+      "status": "en-progreso"
+    },
+    {
+      "id": "d1d1",
+      "userId": 3,
+      "title": "Guardado",
+      "description": "Holas",
       "status": "completada"
-    },
-    {
-      "id": "d366",
-      "userId": "3",
-      "title": "Hola",
-      "description": "GG",
-      "status": "pendiente"
-    },
-    {
-      "id": "5eea",
-      "userId": "3",
-      "title": "3",
-      "description": "3",
-      "status": "pendiente"
     }
   ]
 }

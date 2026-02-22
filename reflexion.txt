@@ -24,8 +24,34 @@
 
 
 
+ACTUALIZACION DE MODULO:
+
+Se agrega carpeta "modulos" la cual contiene 8 archivos js.
+
+*** Se modulariza:
+ === NOMBRE ===                               === FUNCION ===
+
+- dom.js        ===>  Referencias a elementos del DOM, selectores getElementById y 
+funciones de manipulacion visual (showError, clearError, updateMessageCount, hideEmptyState,
+ showEmptyState)
+
+- get.js        ===>  Peticiones GET a la API, validacion de usuario, carga de tareas existentes
+ y manejo del estado global (currentUser, totalMessages)
+
+- post.js       ===>  Peticiones POST a la API, validacion de formulario, creacion de nuevas
+ tareas y renderizado de mensajes en el DOM
+
+- utils.js      ===>  Funciones utilitarias puras sin side effects: validaciones de input, formateo
+ de fechas y generacion de iniciales
+
+- index.js      ===>  Archivo barril (barrel file) que centraliza y re-exporta todas las funciones
+ de los demas modulos para facilitar las importaciones
 
 
- Anotaciones para continuar: 
- agg: Al momento de crear las tareas agregar el boton delete and upload
+*** Se deja vacio: 
+
+- delete.js     ===>  Reservado para futura implementacion de eliminacion de tareas
+- patch.js      ===>  Reservado para futura implementacion de actualizaciones parciales
+- put.js        ===>  Reservado para futura implementacion de actualizaciones completas (edicion)
+
 
